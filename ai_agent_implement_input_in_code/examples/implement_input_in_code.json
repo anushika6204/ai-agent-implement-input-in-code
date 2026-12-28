@@ -1,0 +1,7 @@
+{
+  "case_id": "SUP-1001",
+  "request": "  My order arrived damaged. Please help me with a replacement.  ",
+  "locale": "en-IN",
+  "customer_id": "CUST-SYNTH-001",
+  "category": "returns"
+}

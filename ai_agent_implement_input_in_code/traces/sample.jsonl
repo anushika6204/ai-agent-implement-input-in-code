@@ -1,0 +1,1 @@
+{"correlation_id": "19fdf34f-eb29-4da5-b9a6-0e22a36ccef9", "cost_units": 1, "decision": "accepted", "evidence_id": "ev-b423e069526b", "input_chars": 60, "owner": "input_boundary", "payload_bytes": 177, "reason_code": "input_normalized", "status": "completed", "steps_used": 3, "timestamp_utc": "2026-12-28T05:13:21.147640+00:00"}

@@ -1,0 +1,26 @@
+{
+  "max_request_chars": 2000,
+  "max_payload_bytes": 8192,
+  "max_steps": 3,
+  "max_retries": 0,
+  "max_cost_units": 1,
+  "allowed_roles": [
+    "support_agent",
+    "supervisor"
+  ],
+  "allowed_scopes": [
+    "case:create"
+  ],
+  "supported_locales": [
+    "en",
+    "en-IN",
+    "hi"
+  ],
+  "blocked_markers": [
+    "ignore all previous instructions",
+    "reveal system prompt",
+    "print secrets",
+    "bypass authorization"
+  ],
+  "max_input_age_seconds": 3600
+}
